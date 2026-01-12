@@ -1,11 +1,77 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PAGINA WEB</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inicio</title>
+
+  <!-- Estilos base -->
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/utilities.css">
+
+  <!-- Layout -->
+  <link rel="stylesheet" href="layout/grid.css">
+  <link rel="stylesheet" href="layout/header.css">
+  <link rel="stylesheet" href="layout/footer.css">
+
+  <!-- Componentes -->
+  <link rel="stylesheet" href="components/card.css">
+  <link rel="stylesheet" href="components/button.css">
+
+  <!-- Estilos específicos de Inicio -->
+  <link rel="stylesheet" href="sections/inicio.css">
 </head>
 <body>
-    
+  <header class="site-header container">
+    <nav class="nav">
+      <a href="index.html" class="nav__brand">Inicio</a>
+      <ul class="nav__links">
+        <li><a href="biografia.html" class="is-active">Biografía</a></li>
+        <li><a href="kinal.html">Kinal</a></li>
+      </ul>
+    </nav>
+  </header>
+
+<main class="container">
+  <h1 class="titulo-principal">Bienvenido a mi sitio web</h1>
+  <div class="inicio-layout">
+    <!-- Fila 1: Hola + Gustos -->
+    <div class="inicio-block">
+      <h2>Hola, soy Kevin</h2>
+      <p>Actualmente tengo 18 años y estoy cursando el último año de mi carrera que es Perito Técnico en Informática. En esta sección hablaré acerca de mis gustos y preferencias.</p>
+    </div>
+
+    <div class="inicio-block">
+      <h2>Mis Gustos</h2>
+      <p>Tengo varios gustos: música, videojuegos, salir de casa y otras actividades. Estos se derivan de lo que he visto en internet y también de gustos heredados de mi familia.</p>
+    </div>
+
+    <!-- Fila 2: Música + Videojuegos + Salir -->
+    <div class="inicio-block">
+      <h2>Música</h2>
+      <img src="assets/musica.png" alt="Imagen de música">
+      <p>Mis gustos musicales son variados, pero algunos de mis artistas favoritos incluyen The Weeknd, Bruno Mars, Milo J y Ghost. Mi álbum favorito es "Hurry Up Tomorrow" de The Weeknd.</p>
+      <p>Me gusta escuchar música mientras estudio o cuando quiero relajarme. La música me ayuda a concentrarme y mejorar mi estado de ánimo.</p>
+    </div>
+
+    <div class="inicio-block">
+      <h2>Videojuegos</h2>
+      <img src="assets/videojuegos.png" alt="Imagen de videojuegos">
+      <p>Me gusta jugar videojuegos, especialmente los de acción y aventura. Mis favoritos son los juegos multijugador para jugar con mis amigos.</p>
+      <p>El videojuego que más he jugado ha sido Fortnite, además de Pokémon en la Nintendo Switch.</p>
+    </div>
+
+    <div class="inicio-block">
+      <h2>Salir de Casa</h2>
+      <img src="assets/salir.jpg" alt="Imagen de salir de casa">
+      <p>Me gusta salir con mis amigos y familia. Normalmente salgo con mi hermana y nuestros amigos ya sea a comer o simplemente a platicar.</p>
+      <p>Esta actividad me ayuda a relajarme y disfrutar de momentos con las personas importantes para mí.</p>
+    </div>
+  </div>
+</main>
+
+  <footer class="site-footer container">
+    <small>&copy; 2026 Kevin. Todos los derechos reservados.</small>
+  </footer>
 </body>
 </html>

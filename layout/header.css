@@ -1,0 +1,17 @@
+.site-header {
+  padding: calc(var(--space) * 1) 0;
+}
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.nav__brand { font-weight: 700; }
+.nav__links {
+  list-style: none;
+  display: flex;
+  gap: var(--space);
+  margin: 0; padding: 0;
+}
+.nav__links a { padding: 8px 12px; border-radius: 8px; }
+.nav__links a:hover { background: #1f2937; }

@@ -1,0 +1,181 @@
+/* Fondo general - OPCIÓN 1: Gradiente sutil oscuro 
+body {
+  background: linear-gradient(to bottom, #0f0c29, #302b63, #24243e);
+  color: #e0e0e0;
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+/* OTRAS OPCIONES DE FONDO (comenta la anterior y descomenta una de estas): 
+
+OPCIÓN 2: Patrón de puntos 
+body {
+  background-color: #1a1a2e;
+  background-image: radial-gradient(circle, #2a2a3d 1px, transparent 1px);
+  background-size: 30px 30px;
+  color: #e0e0e0;
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+/* OPCIÓN 3: Gradiente azul-morado */
+body {
+  background: linear-gradient(135deg, #1e3c72, #2a5298, #7e22ce);
+  color: #e0e0e0;
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+/*
+OPCIÓN 4: Negro con textura sutil
+body {
+  background-color: #0a0a0a;
+  background-image: 
+    linear-gradient(30deg, #1a1a1a 12%, transparent 12.5%, transparent 87%, #1a1a1a 87.5%, #1a1a1a),
+    linear-gradient(150deg, #1a1a1a 12%, transparent 12.5%, transparent 87%, #1a1a1a 87.5%, #1a1a1a);
+  background-size: 80px 140px;
+  color: #e0e0e0;
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+OPCIÓN 5: Gris oscuro simple y limpio
+body {
+  background-color: #1f1f1f;
+  color: #e0e0e0;
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+*/
+
+/* Layout principal */
+.inicio-layout {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: auto auto auto;
+  grid-gap: 1.5rem;
+  padding: 2rem;
+}
+
+/* Bloques */
+.inicio-block {
+  background-color: #2a2a3d;
+  border-radius: 15px;
+  padding: 1.8rem;
+  border: 2px solid transparent;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Primer bloque - Hola soy Kevin */
+.inicio-block:nth-child(1) {
+  grid-column: 1 / -1;
+  grid-row: 1;
+  background: linear-gradient(135deg, #5b4f9e 0%, #7c6daf 100%);
+}
+
+/* Segundo bloque - Gustos */
+.inicio-block:nth-child(2) {
+  grid-column: 1 / -1;
+  grid-row: 2;
+  background: linear-gradient(135deg, #d84c6f 0%, #e57a8f 100%);
+}
+
+/* Tercer bloque - Música */
+.inicio-block:nth-child(3) {
+  grid-column: 1;
+  grid-row: 3;
+  background: linear-gradient(135deg, #3d7eaa 0%, #5599cc 100%);
+}
+
+/* Cuarto bloque - Videojuegos */
+.inicio-block:nth-child(4) {
+  grid-column: 2;
+  grid-row: 3;
+  background: linear-gradient(135deg, #3a9f7c 0%, #4dbf99 100%);
+}
+
+/* Quinto bloque - Salir de Casa */
+.inicio-block:nth-child(5) {
+  grid-column: 3;
+  grid-row: 3;
+  background: linear-gradient(135deg, #e67e4d 0%, #f5a362 100%);
+}
+
+/* Hover simple */
+.inicio-block:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+/* Títulos */
+.inicio-block h2 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+/* Párrafos */
+.inicio-block p {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+/* Imágenes */
+.inicio-block img {
+  max-width: 100%;
+  border-radius: 12px;
+  margin: 1rem 0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Responsivo */
+@media (max-width: 1024px) {
+  .inicio-layout {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .inicio-block:nth-child(1),
+  .inicio-block:nth-child(2) {
+    grid-column: 1 / -1;
+  }
+  
+  .inicio-block:nth-child(3) {
+    grid-column: 1;
+    grid-row: 3;
+  }
+  
+  .inicio-block:nth-child(4) {
+    grid-column: 2;
+    grid-row: 3;
+  }
+  
+  .inicio-block:nth-child(5) {
+    grid-column: 1 / -1;
+    grid-row: 4;
+  }
+}
+
+@media (max-width: 768px) {
+  .inicio-layout {
+    grid-template-columns: 1fr;
+  }
+  
+  .inicio-block:nth-child(1),
+  .inicio-block:nth-child(2),
+  .inicio-block:nth-child(3),
+  .inicio-block:nth-child(4),
+  .inicio-block:nth-child(5) {
+    grid-column: 1;
+  }
+}

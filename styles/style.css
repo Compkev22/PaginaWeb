@@ -26,24 +26,127 @@ nav a {
     text-decoration: none;
 }
 
+nav a:hover {
+    text-decoration: underline;
+}
+
 main {
-    max-width: 800px;
+    max-width: 1000px;
     margin: 2rem auto;
     padding: 0 1rem;
 }
 
-section {
-    background-color: #fff;
-    margin-bottom: 2rem;
-    padding: 1.5rem;
-    border-radius: 5px;
-    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+/* Estilos para los bloques principales */
+.bloque {
+    margin-bottom: 3rem;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
 }
 
-section h2 {
+.bloque h2 {
+    color: #fff;
+    padding: 1.5rem;
+    margin: 0;
+    font-size: 1.8rem;
+}
+
+#origenes {
+    background-color: #4a90e2;
+}
+
+#carrera {
+    background-color: #50c878;
+}
+
+#personal {
+    background-color: #ff6b6b;
+}
+
+.contenido-bloque {
+    background-color: #fff;
+    padding: 2rem;
+}
+
+article {
+    margin-bottom: 2rem;
+}
+
+article h3 {
     color: #333;
-    border-bottom: 2px solid #333;
+    border-bottom: 1px solid #ddd;
     padding-bottom: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+article p {
+    margin-bottom: 1rem;
+}
+
+article ul {
+    margin-left: 1.5rem;
+}
+
+article li {
+    margin-bottom: 0.5rem;
+}
+
+/* Estilos para la línea de tiempo */
+.timeline {
+    position: relative;
+    padding-left: 2rem;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background-color: #ddd;
+}
+
+.evento {
+    position: relative;
+    margin-bottom: 2rem;
+    padding-left: 1rem;
+}
+
+.evento::before {
+    content: '';
+    position: absolute;
+    left: -2rem;
+    top: 0.5rem;
+    width: 10px;
+    height: 10px;
+    background-color: #333;
+    border-radius: 50%;
+}
+
+.evento h4 {
+    margin: 0 0 0.5rem 0;
+    color: #555;
+}
+
+.evento p {
+    margin: 0;
+}
+
+/* Estilos para placeholders de imagen */
+.imagen-placeholder {
+    background-color: #f9f9f9;
+    border: 2px dashed #ccc;
+    padding: 2rem;
+    text-align: center;
+    margin: 1rem 0;
+    border-radius: 5px;
+}
+
+.imagen-placeholder p {
+    margin: 0;
+    color: #999;
+    font-style: italic;
 }
 
 footer {
@@ -51,7 +154,21 @@ footer {
     padding: 1rem;
     background-color: #333;
     color: #fff;
-    position: fixed;
-    bottom: 0;
-    width: 100%;
+    margin-top: 3rem;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    main {
+        padding: 0 0.5rem;
+    }
+
+    .contenido-bloque {
+        padding: 1rem;
+    }
+
+    .bloque h2 {
+        font-size: 1.5rem;
+        padding: 1rem;
+    }
 }

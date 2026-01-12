@@ -1,0 +1,5 @@
+main.container {
+  display: grid;
+  gap: calc(var(--space) * 1.5);
+  padding: calc(var(--space) * 1.5) 0;
+}
