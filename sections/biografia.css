@@ -1,0 +1,209 @@
+body {
+  background: linear-gradient(135deg, #0a1828 0%, #0f2027 50%, #0a1828 100%);
+  color: #e0e0e0;
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+
+/* Título principal de biografía */
+.titulo-biografia {
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin: 2rem 0 1.5rem 0;
+  background: linear-gradient(135deg, #4facfe, #00f2fe, #43e9e7);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Layout de biografía */
+.biografia-layout {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(5, auto);
+  grid-gap: 1.5rem;
+  padding: 2rem;
+}
+
+/* Bloques de biografía */
+.bio-block {
+  background-color: #2a2a3d;
+  border-radius: 15px;
+  padding: 1.8rem;
+  border: 2px solid transparent;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Nacimiento - fila 1, ocupa todo el ancho - AZUL OCÉANO */
+.bio-block--nacimiento {
+  grid-column: 1 / -1;
+  grid-row: 1;
+  background: linear-gradient(135deg, #4a8fd6 0%, #6db3e8 100%);
+}
+
+/* Niñez - fila 2, ocupa todo el ancho - TURQUESA */
+.bio-block--ninez {
+  grid-column: 1 / -1;
+  grid-row: 2;
+  background: linear-gradient(135deg, #3ab0b8 0%, #5dc9d1 100%);
+}
+
+/* Vida Estudiantil - fila 3, ocupa todo el ancho - VERDE MENTA OPACO */
+.bio-block--estudiantil {
+  grid-column: 1 / -1;
+  grid-row: 3;
+  background: linear-gradient(135deg, #3a8a7a 0%, #52a693 100%);
+}
+
+/* Vida Actual - fila 4, ocupa todo el ancho - AZUL CELESTE */
+.bio-block--actual {
+  grid-column: 1 / -1;
+  grid-row: 4;
+  background: linear-gradient(135deg, #5b9bd5 0%, #7bb3e0 100%);
+}
+
+/* Expectativas - fila 5, columna 1 - MORADO SUAVE */
+.bio-block--expectativas {
+  grid-column: 1;
+  grid-row: 5;
+  background: linear-gradient(135deg, #7c83c9 0%, #9b9fd8 100%);
+}
+
+/* Dedicación - fila 5, columna 2 - VERDE AQUA */
+.bio-block--dedicacion {
+  grid-column: 2;
+  grid-row: 5;
+  background: linear-gradient(135deg, #4ba89f 0%, #6bc2b8 100%);
+}
+
+/* Hover */
+.bio-block:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+/* Contenido del bloque */
+.bio-block__content {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.5rem;
+}
+
+/* Imagen a la derecha */
+.image-right {
+  flex-direction: row;
+}
+
+/* Imagen a la izquierda */
+.image-left {
+  flex-direction: row-reverse;
+}
+
+/* Media (imágenes) */
+.bio-block__media img {
+  max-width: 180px;
+  min-width: 150px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Texto */
+.bio-block__text h1,
+.bio-block__text h2 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.bio-block__text p {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 0.8rem;
+}
+
+.bio-block__text ul {
+  margin: 0.5rem 0;
+  padding-left: 1.5rem;
+}
+
+.bio-block__text li {
+  margin-bottom: 0.5rem;
+  line-height: 1.6;
+}
+
+/* Botón */
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  margin-top: 1rem;
+  background-color: rgba(255, 255, 255, 0.2);
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: rgba(255, 255, 255, 0.3);
+}
+
+/* Responsivo */
+@media (max-width: 1024px) {
+  .biografia-layout {
+    grid-template-columns: 1fr;
+    grid-gap: 1.5rem;
+  }
+
+  .bio-block--nacimiento,
+  .bio-block--ninez,
+  .bio-block--estudiantil,
+  .bio-block--actual,
+  .bio-block--expectativas,
+  .bio-block--dedicacion {
+    grid-column: 1;
+  }
+
+  .bio-block__media img {
+    max-width: 150px;
+    min-width: 120px;
+  }
+}
+
+@media (max-width: 768px) {
+  .bio-block__content {
+    flex-direction: column !important;
+    text-align: left;
+  }
+
+  .bio-block__media {
+    width: 100%;
+    text-align: center;
+  }
+
+  .bio-block__media img {
+    max-width: 100%;
+    min-width: auto;
+  }
+
+  .titulo-biografia {
+    font-size: 2rem;
+  }
+
+  .bio-block__text h1,
+  .bio-block__text h2 {
+    font-size: 1.5rem;
+  }
+}
+
+
+
+
+
+
+

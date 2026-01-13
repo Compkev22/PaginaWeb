@@ -1,28 +1,4 @@
-/* Fondo general - OPCIÓN 1: Gradiente sutil oscuro 
-body {
-  background: linear-gradient(to bottom, #0f0c29, #302b63, #24243e);
-  color: #e0e0e0;
-  font-family: 'Segoe UI', sans-serif;
-  margin: 0;
-  padding: 0;
-  min-height: 100vh;
-}
 
-/* OTRAS OPCIONES DE FONDO (comenta la anterior y descomenta una de estas): 
-
-OPCIÓN 2: Patrón de puntos 
-body {
-  background-color: #1a1a2e;
-  background-image: radial-gradient(circle, #2a2a3d 1px, transparent 1px);
-  background-size: 30px 30px;
-  color: #e0e0e0;
-  font-family: 'Segoe UI', sans-serif;
-  margin: 0;
-  padding: 0;
-  min-height: 100vh;
-}
-
-/* OPCIÓN 3: Gradiente azul-morado */
 body {
   background: linear-gradient(135deg, #1e3c72, #2a5298, #7e22ce);
   color: #e0e0e0;
@@ -31,31 +7,18 @@ body {
   padding: 0;
   min-height: 100vh;
 }
-/*
-OPCIÓN 4: Negro con textura sutil
-body {
-  background-color: #0a0a0a;
-  background-image: 
-    linear-gradient(30deg, #1a1a1a 12%, transparent 12.5%, transparent 87%, #1a1a1a 87.5%, #1a1a1a),
-    linear-gradient(150deg, #1a1a1a 12%, transparent 12.5%, transparent 87%, #1a1a1a 87.5%, #1a1a1a);
-  background-size: 80px 140px;
-  color: #e0e0e0;
-  font-family: 'Segoe UI', sans-serif;
-  margin: 0;
-  padding: 0;
-  min-height: 100vh;
+
+.titulo-principal {
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin: 2rem 0 1rem 0;
+  background: linear-gradient(135deg, #667eea, #764ba2, #f093fb);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
 }
 
-OPCIÓN 5: Gris oscuro simple y limpio
-body {
-  background-color: #1f1f1f;
-  color: #e0e0e0;
-  font-family: 'Segoe UI', sans-serif;
-  margin: 0;
-  padding: 0;
-  min-height: 100vh;
-}
-*/
 
 /* Layout principal */
 .inicio-layout {
