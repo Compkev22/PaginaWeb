@@ -1,0 +1,54 @@
+/* Variables de colores Fundación Kinal */
+:root {
+    /* Colores principales */
+    --kinal-blue: #00A7E1;
+    --kinal-navy: #1B3C73;
+    --kinal-yellow: #FDB913;
+    --kinal-orange: #F47920;
+    --kinal-pink: #C1277D;
+    
+    /* Colores neutros */
+    --kinal-white: #FFFFFF;
+    --kinal-gray: #F5F5F5;
+    --kinal-dark: #2C3E50;
+    --kinal-black: #000000;
+    
+    /* Tipografía */
+    --font-primary: 'Arial', 'Helvetica', sans-serif;
+    --font-size-base: 16px;
+    --font-size-small: 14px;
+    --font-size-medium: 18px;
+    --font-size-large: 24px;
+    --font-size-xl: 32px;
+    --font-size-xxl: 48px;
+    --font-size-hero: 64px;
+    
+    /* Espaciado */
+    --spacing-xs: 8px;
+    --spacing-sm: 16px;
+    --spacing-md: 24px;
+    --spacing-lg: 40px;
+    --spacing-xl: 60px;
+    --spacing-xxl: 80px;
+    
+    /* Bordes */
+    --border-radius-sm: 8px;
+    --border-radius-md: 10px;
+    --border-radius-lg: 15px;
+    --border-radius-full: 50px;
+    
+    /* Sombras */
+    --shadow-sm: 0 2px 5px rgba(0, 0, 0, 0.1);
+    --shadow-md: 0 5px 15px rgba(0, 0, 0, 0.1);
+    --shadow-lg: 0 10px 30px rgba(0, 0, 0, 0.15);
+    --shadow-xl: 0 15px 40px rgba(0, 0, 0, 0.2);
+    
+    /* Transiciones */
+    --transition-fast: 0.2s ease;
+    --transition-normal: 0.3s ease;
+    --transition-slow: 0.5s ease;
+    
+    /* Layout */
+    --container-max-width: 1200px;
+    --header-height: 90px;
+}

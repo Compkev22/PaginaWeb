@@ -1,0 +1,51 @@
+/* Community Section */
+.community {
+    padding: var(--spacing-xxl) 0;
+    background: var(--kinal-gray);
+}
+
+.community-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: var(--spacing-xl);
+    align-items: center;
+}
+
+.community-image img {
+    width: 100%;
+    border-radius: var(--border-radius-lg);
+    box-shadow: var(--shadow-lg);
+}
+
+.community-text h3 {
+    font-size: 28px;
+    color: var(--kinal-navy);
+    margin-bottom: var(--spacing-md);
+    line-height: 1.3;
+}
+
+.community-text p {
+    font-size: var(--font-size-medium);
+    line-height: 1.8;
+    color: var(--kinal-dark);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .community {
+        padding: var(--spacing-xl) 0;
+    }
+    
+    .community-content {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-md);
+    }
+    
+    .community-text h3 {
+        font-size: 22px;
+    }
+    
+    .community-text p {
+        font-size: var(--font-size-base);
+    }
+}
