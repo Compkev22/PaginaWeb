@@ -1,4 +1,4 @@
-/* Header y Navigation */
+
 .header {
     background: var(--kinal-white);
     box-shadow: var(--shadow-sm);
@@ -6,14 +6,60 @@
     width: 100%;
     top: 0;
     z-index: 1000;
+    padding: var(--spacing-sm) 0;
 }
 
 .nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: var(--spacing-sm) 0;
 }
+
+
+.nav-kinal {
+    justify-content: center;
+    position: relative;
+}
+
+.nav-center {
+    display: flex;
+    gap: var(--spacing-lg);
+    align-items: center;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: var(--kinal-navy);
+    font-weight: 600;
+    font-size: var(--font-size-base);
+    padding: var(--spacing-sm) var(--spacing-md);
+    border-radius: var(--border-radius-sm);
+    transition: all var(--transition-normal);
+    position: relative;
+    white-space: nowrap;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 2px;
+    background: var(--kinal-blue);
+    transition: width var(--transition-normal);
+}
+
+.nav-link:hover {
+    color: var(--kinal-blue);
+    background: var(--kinal-gray);
+}
+
+.nav-link:hover::after {
+    width: 80%;
+}
+
 
 .logo img {
     height: 60px;
@@ -61,10 +107,31 @@
     font-size: var(--font-size-large);
     cursor: pointer;
     color: var(--kinal-navy);
+    position: absolute;
+    right: 0;
 }
 
-/* Responsive */
+
+@media (max-width: 1024px) {
+    .logo img {
+        height: 55px;
+    }
+    
+    .nav-center {
+        gap: var(--spacing-md);
+    }
+    
+    .nav-link {
+        padding: var(--spacing-xs) var(--spacing-sm);
+    }
+}
+
+
 @media (max-width: 768px) {
+    .header {
+        padding: var(--spacing-xs) 0;
+    }
+    
     .nav-menu {
         display: none;
     }
@@ -76,13 +143,29 @@
     .logo img {
         height: 50px;
     }
+
+    .nav-center {
+        gap: var(--spacing-sm);
+    }
+
+    .nav-link {
+        font-size: var(--font-size-small);
+        padding: 8px 12px;
+    }
 }
 
-.nav-kinal {
-    justify-content: center;
-    padding: 10px 16px;
-    border-radius: 8px;
-    background: var(--color-accent);
-    color: #0b1020;
-    font-weight: 600;
+
+@media (max-width: 480px) {
+    .logo img {
+        height: 45px;
+    }
+    
+    .nav-center {
+        gap: 10px;
+    }
+    
+    .nav-link {
+        font-size: 13px;
+        padding: 6px 10px;
+    }
 }

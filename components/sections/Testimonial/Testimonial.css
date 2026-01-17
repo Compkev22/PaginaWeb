@@ -1,4 +1,4 @@
-/* Testimonial Section */
+
 .testimonial {
     padding: var(--spacing-xxl) 0;
     background: var(--kinal-white);
@@ -30,7 +30,6 @@
     color: var(--kinal-dark);
 }
 
-/* Responsive */
 @media (max-width: 768px) {
     .testimonial {
         padding: var(--spacing-xl) 0;

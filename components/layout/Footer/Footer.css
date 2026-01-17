@@ -1,4 +1,4 @@
-/* Footer */
+
 .footer {
     background: var(--kinal-dark);
     color: var(--kinal-white);
@@ -58,7 +58,7 @@
     font-size: var(--font-size-small);
 }
 
-/* Responsive */
+
 @media (max-width: 768px) {
     .footer {
         padding: var(--spacing-lg) 0 var(--spacing-md);

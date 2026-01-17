@@ -50,7 +50,7 @@
     letter-spacing: 2px;
 }
 
-/* Responsive */
+
 @media (max-width: 768px) {
     .hero {
         height: 500px;

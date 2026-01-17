@@ -1,4 +1,4 @@
-/* Estilos básicos para la página de biografía */
+
 
 body {
     font-family: Arial, sans-serif;
@@ -36,7 +36,7 @@ main {
     padding: 0 1rem;
 }
 
-/* Estilos para los bloques principales */
+
 .bloque {
     margin-bottom: 3rem;
     border-radius: 10px;
@@ -91,7 +91,7 @@ article li {
     margin-bottom: 0.5rem;
 }
 
-/* Estilos para la línea de tiempo */
+
 .timeline {
     position: relative;
     padding-left: 2rem;
@@ -133,7 +133,7 @@ article li {
     margin: 0;
 }
 
-/* Estilos para placeholders de imagen */
+
 .imagen-placeholder {
     background-color: #f9f9f9;
     border: 2px dashed #ccc;
@@ -157,7 +157,7 @@ footer {
     margin-top: 3rem;
 }
 
-/* Responsive design */
+
 @media (max-width: 768px) {
     main {
         padding: 0 0.5rem;

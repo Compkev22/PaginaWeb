@@ -1,4 +1,4 @@
-/* Community Section */
+
 .community {
     padding: var(--spacing-xxl) 0;
     background: var(--kinal-gray);
@@ -30,7 +30,7 @@
     color: var(--kinal-dark);
 }
 
-/* Responsive */
+
 @media (max-width: 768px) {
     .community {
         padding: var(--spacing-xl) 0;

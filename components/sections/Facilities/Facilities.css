@@ -1,4 +1,4 @@
-/* Facilities Section */
+
 .facilities {
     padding: var(--spacing-xxl) 0;
     background: var(--kinal-white);
@@ -24,7 +24,7 @@
     object-fit: cover;
 }
 
-/* Responsive */
+
 @media (max-width: 768px) {
     .facilities {
         padding: var(--spacing-xl) 0;

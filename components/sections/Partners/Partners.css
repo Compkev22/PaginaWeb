@@ -1,4 +1,4 @@
-/* Partners Section */
+
 .partners {
     padding: var(--spacing-xl) 0;
     background: var(--kinal-navy);
@@ -34,7 +34,6 @@
     width: auto;
 }
 
-/* Responsive */
 @media (max-width: 768px) {
     .partners {
         padding: var(--spacing-lg) 0;

@@ -1,4 +1,4 @@
-/* Impact Stats Section */
+
 .impact {
     padding: var(--spacing-xxl) 0;
     background: var(--kinal-navy);
@@ -6,7 +6,7 @@
 
 .stats-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    grid-template-columns: repeat(4, 1fr);
     gap: var(--spacing-lg);
 }
 
@@ -50,7 +50,19 @@
     font-weight: 600;
 }
 
-/* Responsive */
+
+@media (max-width: 1024px) {
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--spacing-md);
+    }
+    
+    .stat-card {
+        padding: var(--spacing-lg) var(--spacing-md);
+    }
+}
+
+
 @media (max-width: 768px) {
     .impact {
         padding: var(--spacing-xl) 0;
@@ -62,16 +74,34 @@
     }
     
     .stat-card {
-        padding: var(--spacing-lg) var(--spacing-md);
+        padding: var(--spacing-md) var(--spacing-sm);
     }
     
     .stat-card h3 {
         font-size: var(--font-size-xl);
     }
+    
+    .stat-card p {
+        font-size: var(--font-size-base);
+    }
 }
 
+
 @media (max-width: 480px) {
+    .impact {
+        padding: var(--spacing-lg) 0;
+    }
+    
     .stats-grid {
         grid-template-columns: 1fr;
+        gap: var(--spacing-sm);
+    }
+    
+    .stat-card {
+        padding: var(--spacing-md);
+    }
+    
+    .stat-card h3 {
+        font-size: var(--font-size-large);
     }
 }
